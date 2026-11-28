@@ -8,7 +8,7 @@ Shared [Agent Skills](https://agentskills.io) for **Claude Code** and **OpenAI C
 
 | Skill | Use it for |
 |---|---|
-| [`learning-instructor`](skills/learning-instructor/SKILL.md) | teach like a trainer: practice drills plus challenges, answer sheets kept on a separate branch, concept cards with simple words, industry terms and links |
+| [`learning-instructor`](skills/learning-instructor/SKILL.md) | teach like a trainer: product-first practice drills plus challenges, answer sheets kept on a separate branch, concept cards with simple words, industry terms and links |
 | [`lean-inception`](skills/lean-inception/SKILL.md) | Paulo Caroli's Lean Inception: vision, is/is not, personas, journeys, feature review, Feature Sequencer rules, MVP Canvas; artifacts drive the roadmap |
 | [`human-centered-ux`](skills/human-centered-ux/SKILL.md) | Don Norman's principles: discoverability, affordances, signifiers, constraints, mapping, feedback, conceptual models, designing for error, alerts, accessibility |
 | [`spec-driven-change`](skills/spec-driven-change/SKILL.md) | OpenSpec proposal, spec delta with Given/When/Then scenarios, design, tasks |
